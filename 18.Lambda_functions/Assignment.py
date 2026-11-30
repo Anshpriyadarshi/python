@@ -46,3 +46,4 @@
 # final_price = lambda price, discount: price * (1 - discount / 100)
 # price_after_discount = final_price(original_price, discount_percentage)
 # print(price_after_discount) 
+
