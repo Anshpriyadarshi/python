@@ -1,41 +1,125 @@
+# ASSIGNMENT
 # #Question 1
-# numbers = [10,20,30,40,50]
-# print(numbers[0])
-# print(numbers[4])
+# num=[]
+# length=int(input("enter your length: "))
+# for i in range(length):
+#     a=num.append(int(input("enter your list integer: ")))
+# print("First:",num[0],"Second:",num[-1])
+
 
 # #Question 2
-# numbers = [1,2,3,4,5]
-# numbers[1] = 30
-# print(numbers)
+# num=[]
+# length=int(input("enter your length: "))
+# for i in range(length):
+#     a=num.append(input("enter your color: "))
+# select=int(input("enter your index: "))
+# print(num[select])
+
 
 # #Question 3
-# numbers = [10, 20, 30, 40]
-# for number in numbers:
-#     print(number)
+# num=[]
+# length=int(input("enter your length: "))
+# for i in range(length):
+#     a=num.append(input("enter your list items: "))
+# print(num[-2])
+
 
 # #Question 4
-# numbers = [10,20,30,40]
-# numbers.append(50)
-# numbers.insert(3,55)
-# numbers.extend([70,80])
-# print(numbers)
+# num=[]
+# length=int(input("enter your length: "))
+# for i in range(length):
+#     a=num.append(int(input("enter your list items: ")))
+# select=int(input("enter your index: "))
+# item=int(input("enter your new item: "))
+# num[select]=item
+# print(num)
+
 
 # #Question 5
-# numbers = [10,20,30,40,50]
-# numbers.remove(30)
-# last_value = numbers.pop()
-# print(numbers)
+# num=[]
+# length=int(input("enter your length: "))
+# for i in range(length):
+#     a=num.append(int(input("enter your list items: ")))
+# print(num[:3])
+
 
 # #Question 6
-# my_list = [1, 2, 3, 4, 5]
-# value_to_check = 3
-# if value_to_check in my_list:
-#     print(f"{value_to_check} exists in the list.")
-# else:
-#     print(f"{value_to_check} does not exist in the list.")
+# num=[]
+# length=int(input("enter your length: "))
+# for i in range(length):
+#     a=num.append(input("enter your list items: "))
+# print(num[2:])
+
+
 
 # #Question 7
-# numbers = [10, 20, 30, 40, 50, 60]
-# length_of_numbers = len(numbers)
-# print(length_of_numbers)
+# num=[]
+# length=int(input("enter your length: "))
+# for i in range(length):
+#     a=num.append(int(input("enter your list items: ")))
+# print(num[::2])
 
+
+# #Question 8
+# num=[]
+# length=int(input("enter your length: "))
+# for i in range(length):
+#     a=num.append(input("enter your list items: "))
+# print(num[::-1])
+
+
+# #Question 9
+# num=[]
+# length=int(input("enter your length: "))
+# for i in range(length):
+#     a=num.append(int(input("enter your list items: ")))
+# new=int(input("enter your new item: "))
+# b=num.append(new)
+# print(num)
+
+
+# #Question 10
+# num=[]
+# length=int(input("enter your length: "))
+# for i in range(length):
+#     a=num.append(int(input("enter your list items: ")))
+# num1=[]
+# length1=int(input("enter your second list length: "))
+# for j in range(length1):
+#     b=num1.append(int(input("enter your list item: ")))
+# print(num+num1)
+
+
+# #Question 11
+# num=[]
+# count=0
+# length=int(input("enter your length: "))
+# for i in range(length):
+#     a=num.append(int(input("enter your list items: ")))
+# target=int(input("enter your target value: "))
+# for j in range(len(num)):
+#     if num[j]==target:
+#         count+=1
+# print(count)
+
+
+# #Question 12
+# num=[]
+# length=int(input("enter your length: "))
+# for i in range(length):
+#     a=num.append(int(input("enter your list items: ")))
+# num.sort()
+# print(num)   
+
+
+# #Question 13
+# num=[]
+# length=int(input("enter your row length: "))
+# column=int(input("enter your column length: "))
+# for i in range(length):
+#     row=[]
+#     for j in range(column):
+#         a=row.append(int(input("enter your list items: ")))
+#     num.append(row)    
+# print(num)
+# print(num[1][0])
