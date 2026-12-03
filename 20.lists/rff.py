@@ -34,3 +34,28 @@
 # numbers.clear()
 # print(numbers)
 
+# #Matrix code 
+# row = int(input("Enter the no. of rows:~"))
+# col = int(input("Enter thr no. of columns:~"))
+# matrix = []
+# for i in range(row):
+#     lst=[]
+#     for j in range(col):
+#         element=int(input(f"Enter element at {i,j}:~"))
+#         lst.append(element)
+#     matrix.append(lst)
+
+# for i in range(row):
+#     print(matrix[i])
+
+# #Output:~
+# # Enter the no. of rows:~2
+# # Enter thr no. of columns:~3
+# # Enter element at (0, 0):~1
+# # Enter element at (0, 1):~2
+# # Enter element at (0, 2):~3
+# # Enter element at (1, 0):~4
+# # Enter element at (1, 1):~5
+# # Enter element at (1, 2):~6
+# # [1, 2, 3]
+# # [4, 5, 6]
