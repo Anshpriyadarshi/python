@@ -1,0 +1,68 @@
+#Difference btw list,tuple,set,Dictionary.
+"""list ~ [1,2,3]   = ordered , Mutable
+tuple ~ (1,2,3)  = ordered , Immutable
+set ~  {1,2,3}   = not ordered , mutable
+dictionary ~ { key : value} """
+
+# list ----------------------------------------
+lst = [1,2,2,3]
+print(lst)                  
+
+# output~ [1,2,2,3] 
+# ~ values can repeat themself
+
+lst[0]=100
+lst.append(4)
+print(lst)
+
+#output ~ [100, 2, 2, 3, 4]
+# can add values 
+
+#Tuple ----------------------------------------
+tup = (1,2,2,3)
+print(tup)
+
+# output~ (1,2,2,3)
+# ~ values can repeat themself
+# ~ immutable - does not support item assignment , cannot add values 
+
+#set -------------------------------------------
+st={1,2,2,2,2,3}
+print(st)
+
+# output ~ {1,2,3}
+# ~ values cannot repeat themself
+
+st.add(4)
+print(st)
+
+# output ~ {1, 2, 3, 4}
+# can add values 
+
+#Dictionary -------------------------------------
+
+dct = {"a": 1, "b": 2, "a": 100}
+dct["c"] = 3
+print(dct)
+
+# output ~ {'a': 100, 'b': 2, 'c': 3}
+# if the same key is used then the last key will be printed
+# values can be added 
+
+dct.keys()
+# see the keys inside dictionary
+dct.values()
+# see the values inside dictionary
+
+#methods provided for making these ------------------------
+ls1 = list([1,2,3])
+print(ls1)
+
+tp1 = tuple([1,2,3])
+print(tp1)
+
+st1 = set([1,2,3])
+print(st1)
+
+dc1 = dict(key = "value")
+print(dc1)
