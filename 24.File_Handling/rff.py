@@ -36,3 +36,4 @@
 #     print('Average:',total/count)
 # else:
 #     print('no student record')
+

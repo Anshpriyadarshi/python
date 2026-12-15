@@ -1,0 +1,3 @@
+Python is easy
+
+Files store data
