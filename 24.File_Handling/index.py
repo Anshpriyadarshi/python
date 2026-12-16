@@ -1,10 +1,8 @@
-# with open("output.txt", "r", encoding="utf-8") as file:
-#     content=file.read()
-#     content=content.strip("[]")
-#     content=content.split(",")
-#     print(content)
-# count = 0
-# for i in content:
-#     count+=int(i)
-# print("Addition =",count)
-
+import json
+with open('student.json','r',encoding='utf-8') as file:
+    student = json.load(file)
+print(student['name'])
+print(student['language'])
+print(student['id'])
+print(student['bio'])
+print(student['version'])
