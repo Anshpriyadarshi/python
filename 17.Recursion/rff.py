@@ -61,3 +61,25 @@
 
 # /////////////////////////////////------------------------------------/////////////////////////////////
 
+# # palindrome code in recursion 
+
+def is_palindrome(s):
+    # Remove spaces and convert to lowercase for uniformity
+    s = s.replace(" ", "").lower()
+    
+    # Base case: if the string is empty or has one character
+    if len(s) <= 1:
+        return True
+    
+    # Check the first and last characters
+    if s[0] != s[-1]:
+        return False
+    
+    # Recursive case: check the substring without the first and last characters
+    return is_palindrome(s[1:-1])
+
+# Test the function
+test_string = "A man a plan a canal Panama"
+result = is_palindrome(test_string)
+print(f'"{test_string}" is a palindrome: {result}')
+
