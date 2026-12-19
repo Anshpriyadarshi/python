@@ -7,3 +7,4 @@ with open("student.json","r") as file:
     print(f"Name:{name}")
     print(f"Age:{age}")
     print(f"Course:{course}")
+    

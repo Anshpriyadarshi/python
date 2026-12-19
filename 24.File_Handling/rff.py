@@ -37,5 +37,8 @@
 # else:
 #     print('no student record')
 
-
+# import json 
+# student = {'name': 'Ansh', 'marks': 78, 'passed': True}
+# with open("result.json","w",encoding="utf-8") as file:
+#     json.dump(student,file,indent=4,ensure_ascii=False)
 
